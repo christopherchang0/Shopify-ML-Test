@@ -1,0 +1,19 @@
+# Core ML and Data Science
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+joblib>=1.1.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Deep Learning (Optional - for LSTM model)
+tensorflow>=2.8.0
+
+# Progress bars and utilities
+tqdm>=4.62.0
+
+# Jupyter notebook support (Optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0
